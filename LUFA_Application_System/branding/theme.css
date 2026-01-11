@@ -1,0 +1,10 @@
+
+        :root {
+          --primary: #0B5ED7;
+          --secondary: #FCD116;
+          --accent: #000000;
+        }
+        body {
+          font-family: 'Arial', sans-serif;
+        }
+    
